@@ -5,7 +5,7 @@
 
 <p align="center"><sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub></p>
 
-<img src="assets/about.svg" width="100%" alt="About yashwanth k">
+<img src="assets/about.svg" width="100%" alt="About Yashwanth K">
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats">
 
