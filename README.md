@@ -12,10 +12,10 @@
 ### `> PROJECTS`
 
 <p>
-  <a href="https://github.com/yashwanth270405-creator/Esp32-Wifi-Anomaly-Detection"><img src="assets/project-0.svg" width="49%" alt="Esp32-Wifi-Anomaly-Detection"></a>
-  <a href="https://github.com/yashwanth270405-creator/Parallel-Speedup-Simulator"><img src="assets/project-1.svg" width="49%" alt="Parallel-Speedup-Simulator"></a>
-  <a href="https://github.com/yashwanth270405-creator/ESP32-WiFi-Bluetooth-Jammer"><img src="assets/project-2.svg" width="49%" alt="ESP32-WiFi-Bluetooth-Jammer"></a>
-  <a href="https://github.com/yashwanth270405-creator/Esp32-Cam-Automatic-Number-Plate-Recognition"><img src="assets/project-3.svg" width="49%" alt="Esp32-Cam-Automatic-Number-Plate-Recognition"></a>
+  <a href="https://github.com/yashwanth270405-creator/phishdocket"><img src="assets/project-0.svg" width="49%" alt="phishdocket"></a>
+  <a href="https://github.com/yashwanth270405-creator/Esp32-Wifi-Anomaly-Detection"><img src="assets/project-1.svg" width="49%" alt="Esp32-Wifi-Anomaly-Detection"></a>
+  <a href="https://github.com/yashwanth270405-creator/Parallel-Speedup-Simulator"><img src="assets/project-2.svg" width="49%" alt="Parallel-Speedup-Simulator"></a>
+  <a href="https://github.com/yashwanth270405-creator/ESP32-WiFi-Bluetooth-Jammer"><img src="assets/project-3.svg" width="49%" alt="ESP32-WiFi-Bluetooth-Jammer"></a>
 </p>
 
 <img src="assets/activity.svg" width="100%" alt="Contribution activity and streaks">
